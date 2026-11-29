@@ -1,0 +1,16 @@
+name,role,status,missions,success_rate,energy_output,age,team
+IronMan,Hero,Available,45,92.5,98.7,48,Avengers
+Thor,Hero,Injured,32,88,95.2,1500,Avengers
+Hulk,Hero,On Mission,28,79.5,,49,Avengers
+BlackWidow,Hero,Available,50,96,78.3,36,Avengers
+Hawkeye,Hero,Available,38,85,72.1,42,Avengers
+SpiderMan,Hero,Injured,15,78,81.5,,Avengers
+CaptainAmerica,Hero,Available,60,94.5,88.9,105,Avengers
+WinterSoldier,Hero,On Mission,40,,76.4,106,Shield
+Wolverine,Hero,Available,75,91,93.8,197,XMen
+Storm,Hero,Available,30,82.5,69.7,35,XMen
+Loki,Villain,Captured,,45,55.2,1500,Asgard
+Thanos,Villain,At Large,12,38.5,,,
+RedSkull,Villain,Captured,8,42,48.3,103,Hydra
+Ultron,Villain,Neutralised,5,,61.2,,
+NickFury,Support,Available,90,97.5,65.4,79,Shield
